@@ -1,0 +1,60 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file>Src/Icons/Hover/closeicohover.png</file>
+        <file>Src/Icons/Default/closeico.png</file>
+        <file>Src/Icons/Default/minico.png</file>
+        <file>Src/Icons/Default/logoicon.png</file>
+        <file>Src/Icons/Default/helpicon.png</file>
+        <file>Src/Img/avatar.jpg</file>
+        <file>Src/Icons/Hover/chaticon.png</file>
+        <file>Src/Icons/Default/chaticon.png</file>
+        <file>Src/Icons/Default/contacticon.png</file>
+        <file>Src/Icons/Hover/contacticon.png</file>
+        <file>Src/Icons/Default/favoritesicon.png</file>
+        <file>Src/Icons/Hover/favoritesicon.png</file>
+        <file>Src/Icons/Default/settingicon.png</file>
+        <file>Src/Icons/Hover/settingicon.png</file>
+        <file>Src/Icons/Default/cameraicon.png</file>
+        <file>Src/Icons/Default/fileicon.png</file>
+        <file>Src/Icons/Default/photoicon.png</file>
+        <file>Src/Icons/Default/screenshoticon.png</file>
+        <file>Src/Icons/Hover/cameraicon.png</file>
+        <file>Src/Icons/Hover/fileicon.png</file>
+        <file>Src/Icons/Hover/photoicon.png</file>
+        <file>Src/Icons/Hover/screenshoticon.png</file>
+        <file>Src/Img/avatar2.jpg</file>
+        <file>Src/Icons/ImgBoxIcon/bmp.png</file>
+        <file>Src/Icons/ImgBoxIcon/jpg.png</file>
+        <file>Src/Icons/ImgBoxIcon/png.png</file>
+        <file>Src/Icons/ImgBoxIcon/file.png</file>
+        <file>Src/Icons/Default/start.png</file>
+        <file>Src/Icons/Default/stop.png</file>
+        <file>Src/Icons/Hover/start.png</file>
+        <file>Src/Icons/Default/else.png</file>
+        <file>Src/Icons/Default/videocall.png</file>
+        <file>Src/Icons/Default/voicecall.png</file>
+        <file>Src/Icons/Hover/else.png</file>
+        <file>Src/Icons/Hover/videocall.png</file>
+        <file>Src/Icons/Hover/voicecall.png</file>
+        <file>Src/Icons/Default/chat.png</file>
+        <file>Src/Icons/Hover/chat.png</file>
+        <file>Src/Icons/Default/switchoff.png</file>
+        <file>Src/Icons/Hover/switchon.png</file>
+        <file>Src/Icons/Hover/tick.png</file>
+        <file>Src/Icons/Default/searchicon.png</file>
+        <file>Src/Icons/Default/fileinchaticon.png</file>
+        <file>Src/Icons/Default/deletefileicon.png</file>
+        <file>Src/Icons/Default/openindir.png</file>
+        <file>Src/Icons/Default/addfileicon.png</file>
+        <file>Src/Icons/Hover/addfileicon.png</file>
+        <file>Src/Icons/Hover/deletefileicon.png</file>
+        <file>Src/Icons/Hover/openindir.png</file>
+        <file>Src/Icons/Default/down.png</file>
+        <file>Src/Icons/Default/addfriend.png</file>
+        <file>Src/Icons/Hover/addfriend.png</file>
+        <file>Src/Icons/Default/unvisible.png</file>
+        <file>Src/Icons/Hover/visible.png</file>
+    </qresource>
+    <qresource prefix="/"/>
+    <qresource prefix="/img"/>
+</RCC>

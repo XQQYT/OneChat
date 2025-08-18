@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MyFavorites</class>
+ <widget class="QWidget" name="MyFavorites">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1121</width>
+    <height>796</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QListWidget#listWidget{
+	outline:0px;
+	border:0px solid rgb(255, 255, 255);
+	
+	background-color: rgb(245, 245, 245);
+}
+#listWidget::item:hover{
+	background-color:rgb(182, 235, 188);
+}
+#listWidget::item:selected{
+	background-color:rgb(162, 215, 168);
+	border:0px solid rgb(255,255,255);
+}
+
+</string>
+  </property>
+  <widget class="QListWidget" name="listWidget">
+   <property name="geometry">
+    <rect>
+     <x>1</x>
+     <y>36</y>
+     <width>1121</width>
+     <height>761</height>
+    </rect>
+   </property>
+   <property name="mouseTracking">
+    <bool>false</bool>
+   </property>
+   <property name="contextMenuPolicy">
+    <enum>Qt::CustomContextMenu</enum>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

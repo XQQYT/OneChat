@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>SendFileWidget</class>
+ <widget class="QWidget" name="SendFileWidget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>300</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget#ImgBox{
+	background-color: rgb(230,230,230);
+}
+QPushButton#btn_cancel{
+	background-color:rgb(255, 255, 255);
+	border-radius:5px;
+	font: 20px &quot;黑体&quot;;
+}
+#btn_cancel:hover{
+	background-color:rgb(240,240,240);
+	border-radius:5px;
+}
+#btn_send{
+	background-color:rgb(162, 215, 168);
+	border-radius:5px;
+	color:rgb(255,255,255);
+	font: 20px &quot;黑体&quot;;
+}
+#btn_send:hover{
+	background-color:rgb(147, 200, 153);
+
+}
+#btn_addfile{
+	border-image: url(:/icons/Src/Icons/Default/addfileicon.png);
+}
+#btn_addfile:hover{
+	border-image: url(:/icons/Src/Icons/Hover/addfileicon.png);
+}
+#btn_deletefile{
+	border-image: url(:/icons/Src/Icons/Default/deletefileicon.png);
+}
+#btn_deletefile:hover{
+	
+	border-image: url(:/icons/Src/Icons/Hover/deletefileicon.png);
+}
+#btn_openindir{
+	
+	border-image: url(:/icons/Src/Icons/Default/openindir.png);
+}
+#btn_openindir:hover{
+	
+	
+	border-image: url(:/icons/Src/Icons/Hover/openindir.png);
+}
+
+QListWidget{
+	border:0px solid rgb(255,255,255);
+}</string>
+  </property>
+  <widget class="QPushButton" name="btn_cancel">
+   <property name="geometry">
+    <rect>
+     <x>170</x>
+     <y>259</y>
+     <width>91</width>
+     <height>36</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>取消</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_send">
+   <property name="geometry">
+    <rect>
+     <x>280</x>
+     <y>259</y>
+     <width>91</width>
+     <height>36</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>发送</string>
+   </property>
+  </widget>
+  <widget class="QListWidget" name="listWidget">
+   <property name="geometry">
+    <rect>
+     <x>1</x>
+     <y>4</y>
+     <width>399</width>
+     <height>221</height>
+    </rect>
+   </property>
+   <property name="mouseTracking">
+    <bool>true</bool>
+   </property>
+   <property name="contextMenuPolicy">
+    <enum>Qt::CustomContextMenu</enum>
+   </property>
+   <property name="toolTip">
+    <string>右键</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_addfile">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>232</y>
+     <width>21</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="toolTip">
+    <string>添加文件</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_deletefile">
+   <property name="geometry">
+    <rect>
+     <x>35</x>
+     <y>230</y>
+     <width>28</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="toolTip">
+    <string>删除文件</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_openindir">
+   <property name="geometry">
+    <rect>
+     <x>70</x>
+     <y>230</y>
+     <width>25</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="toolTip">
+    <string>在文件夹中打开</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

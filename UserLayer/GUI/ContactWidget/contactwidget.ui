@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ContactWidget</class>
+ <widget class="QWidget" name="ContactWidget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1121</width>
+    <height>796</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QListWidget#listWidget{
+	outline:0px;
+	border:0px solid rgb(255, 255, 255);
+	background-color: rgb(235, 235, 235);
+}
+#listWidget::item:hover{
+	background-color:rgb(182, 235, 188);
+}
+#listWidget::item:selected{
+	background-color:rgb(162, 215, 168);
+	border:0px solid rgb(255,255,255);
+}
+
+
+
+QPushButton#btn_chat{
+	
+	border-image: url(:/icons/Src/Icons/Default/chat.png);
+}
+#btn_chat:hover{
+	
+	border-image: url(:/icons/Src/Icons/Hover/chat.png);
+}
+#btn_voicecall{
+	
+	border-image: url(:/icons/Src/Icons/Default/voicecall.png);
+}
+
+#btn_voicecall:hover{
+	border-image: url(:/icons/Src/Icons/Hover/voicecall.png);
+}
+#btn_videocall{
+	
+	border-image: url(:/icons/Src/Icons/Default/videocall.png);
+}
+#btn_videocall:hover{
+	
+	border-image: url(:/icons/Src/Icons/Hover/videocall.png);
+}
+#btn_else{
+	outline:0px;
+	border-image: url(:/icons/Src/Icons/Default/else.png);
+}
+
+#btn_else:hover{
+	outline:0px;
+	border-image: url(:/icons/Src/Icons/Hover/else.png);
+}
+#btn_addfriend{
+	background-color:transparent;
+	border-image: url(:/icons/Src/Icons/Default/addfriend.png);
+}
+#btn_addfriend:hover{
+	
+	border-image: url(:/icons/Src/Icons/Hover/addfriend.png);
+}
+
+
+
+
+QFrame#frame{
+	
+	background-color: rgb(255, 255, 255);
+}
+
+QLineEdit#lineEdit_search{
+	border:0px solid white;
+	border-radius:8px;
+	background-color: rgb(235, 235, 235)
+
+}
+#lineEdit_search:focus{
+	border: 2px solid rgb(182, 235, 188);
+}
+
+
+
+
+
+
+</string>
+  </property>
+  <widget class="QListWidget" name="listWidget">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>50</y>
+     <width>231</width>
+     <height>701</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_contactavatar">
+   <property name="geometry">
+    <rect>
+     <x>500</x>
+     <y>120</y>
+     <width>120</width>
+     <height>120</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="scaledContents">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_contactname">
+   <property name="geometry">
+    <rect>
+     <x>650</x>
+     <y>130</y>
+     <width>401</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>等线</family>
+     <pointsize>20</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_chat">
+   <property name="geometry">
+    <rect>
+     <x>470</x>
+     <y>460</y>
+     <width>51</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="toolTip">
+    <string>发消息</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_voicecall">
+   <property name="geometry">
+    <rect>
+     <x>630</x>
+     <y>460</y>
+     <width>51</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="toolTip">
+    <string>语音通话</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_videocall">
+   <property name="geometry">
+    <rect>
+     <x>780</x>
+     <y>460</y>
+     <width>51</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="toolTip">
+    <string>视频通话</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_else">
+   <property name="geometry">
+    <rect>
+     <x>1030</x>
+     <y>50</y>
+     <width>41</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>黑体</family>
+     <pointsize>9</pointsize>
+    </font>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>231</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::StyledPanel</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+   <widget class="QLineEdit" name="lineEdit_search">
+    <property name="geometry">
+     <rect>
+      <x>4</x>
+      <y>11</y>
+      <width>191</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="placeholderText">
+     <string>OC号\昵称</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn_addfriend">
+    <property name="geometry">
+     <rect>
+      <x>202</x>
+      <y>10</y>
+      <width>24</width>
+      <height>24</height>
+     </rect>
+    </property>
+    <property name="cursor">
+     <cursorShape>PointingHandCursor</cursorShape>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+  </widget>
+  <widget class="Line" name="line">
+   <property name="geometry">
+    <rect>
+     <x>220</x>
+     <y>0</y>
+     <width>20</width>
+     <height>801</height>
+    </rect>
+   </property>
+   <property name="orientation">
+    <enum>Qt::Vertical</enum>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_oc">
+   <property name="geometry">
+    <rect>
+     <x>650</x>
+     <y>190</y>
+     <width>401</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>等线</family>
+     <pointsize>12</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel{
+	
+	color: rgb(91, 91, 91);
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton">
+   <property name="geometry">
+    <rect>
+     <x>230</x>
+     <y>50</y>
+     <width>891</width>
+     <height>751</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+	background-color:transparent;
+}
+QPushButton:hover{
+	background-color:transparent;
+}
+QPushButton:pressed{
+	background-color:transparent;
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="NewFriendApplyBtn" name="widget" native="true">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>750</y>
+     <width>228</width>
+     <height>47</height>
+    </rect>
+   </property>
+  </widget>
+  <zorder>pushButton</zorder>
+  <zorder>listWidget</zorder>
+  <zorder>label_contactavatar</zorder>
+  <zorder>label_contactname</zorder>
+  <zorder>btn_chat</zorder>
+  <zorder>btn_voicecall</zorder>
+  <zorder>btn_videocall</zorder>
+  <zorder>btn_else</zorder>
+  <zorder>frame</zorder>
+  <zorder>line</zorder>
+  <zorder>label_oc</zorder>
+  <zorder>widget</zorder>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>NewFriendApplyBtn</class>
+   <extends>QWidget</extends>
+   <header>UserLayer/GUI/ContactWidget/newfriendapplybtn.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

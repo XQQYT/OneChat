@@ -1,0 +1,8 @@
+user
+password
+remember
+autplogon
+newmessagering
+voicecallring
+videocallring
+enter

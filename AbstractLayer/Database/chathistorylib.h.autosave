@@ -1,0 +1,21 @@
+#ifndef CHATHISTORYLIB_H
+#define CHATHISTORYLIB_H
+
+#include <QObject>
+#include <QList>
+#include <QPair>
+class ChatHistoryLib : public QObject
+{
+    Q_OBJECT
+public:
+    static ChatHistoryLib* getInstance();
+
+signals:
+
+private:
+    ChatHistoryLib();
+    static ChatHistoryLib* chatlib;
+    static QList<QPair<QString,QString>> chathistorylist;
+};
+
+#endif // CHATHISTORYLIB_H
